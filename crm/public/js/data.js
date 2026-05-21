@@ -41,7 +41,7 @@ const ROLES_INFO = {
 };
 
 const SEED_USERS = [
-  { id:"USR-001",username:"ZAT-001",password:"ZATPL",  role:"super_admin",    name:"Admin User",     email:"admin@zenjade.com",  dept:"Management",active:true,createdAt:"2024-01-01" },
+  { id:"USR-001",username:"ZAT-001",password:"ZATPL1",  role:"super_admin",    name:"Admin User",     email:"admin@zenjade.com",  dept:"Management",active:true,createdAt:"2024-01-01" },
   { id:"USR-002",username:"ZAT-002",password:"ZATPL", role:"manager",        name:"Deepa Mohan",    email:"deepa@zenjade.com",  dept:"Operations", active:true,createdAt:"2024-01-15" },
   { id:"USR-003",username:"ZAT-003",password:"ZATPL", role:"sales_executive",name:"Ravi Kumar",     email:"ravi@zenjade.com",   dept:"Sales",      active:true,createdAt:"2024-02-01" },
   { id:"USR-004",username:"ZAT-004",password:"ZATPL", role:"sales_executive",name:"Preethi Selvam", email:"preethi@zenjade.com",dept:"Sales",      active:true,createdAt:"2024-02-10" },

@@ -11,7 +11,7 @@ let users = [
   {
     id: "USR-001",
     username: "ZAT-001",
-    password: "ZATPL",
+    password: "ZATPL1",
     role: "super_admin",
     name: "Admin User",
     email: "admin@zenjade.com",
